@@ -16,6 +16,7 @@
             Console.WriteLine("thanks" + " " + firstname+lastname);
             Console.ReadLine();
             DateTime dateTime = DateTime.Now;
+            Console.WriteLine("");
         }
     }
 }
